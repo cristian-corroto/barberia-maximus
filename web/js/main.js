@@ -44,17 +44,27 @@
   requestAnimationFrame(function () { setTimeout(function () { d.body.classList.add('ready'); }, 120); });
 
   /* Vídeo de la portada: cámara lenta y bucle sin salto (dos copias que se funden).
-     Se queda en la imagen fija si el usuario pide menos movimiento, ahorro de datos,
-     o si el navegador bloquea la reproducción automática (p. ej. modo ahorro en iPhone). */
+     Se reproduce también con «reducir movimiento» (es lento, de fondo y sin sonido: muchos móviles lo
+     activan solos con el ahorro de batería). Solo se queda en la imagen fija con ahorro de datos.
+     Si el navegador bloquea la reproducción automática (modo ahorro en iPhone), arranca al primer toque. */
   var hvs = [].slice.call(d.querySelectorAll('.hv'));
   var saveData = navigator.connection && navigator.connection.saveData;
-  if (hvs.length === 2 && !rm && !saveData) {
+  if (hvs.length === 2 && !saveData) {
     var RATE = 0.45, FADE = 0.38, cur = 0, hvOn = true;
     hvs.forEach(function (v) { v.playbackRate = RATE; v.defaultPlaybackRate = RATE; });
+    var blocked = false;
     var startV = function (v) {
       v.currentTime = 0; v.playbackRate = RATE;
-      var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});
+      var pr = v.play(); if (pr && pr.catch) pr.catch(function () { blocked = true; });
     };
+    /* Reproducción automática bloqueada: el primer toque, deslizamiento o clic cuenta como permiso */
+    var unblock = function () {
+      if (!blocked) return;
+      blocked = false;
+      var v = hvs[cur]; v.playbackRate = RATE;
+      var pr = v.play(); if (pr && pr.catch) pr.catch(function () { blocked = true; });
+    };
+    ['touchend', 'click', 'keydown'].forEach(function (ev) { addEventListener(ev, unblock, { passive: true }); });
     var loopV = function () {
       if (!hvOn) return;
       var a = hvs[cur], b = hvs[1 - cur];
@@ -107,7 +117,6 @@
       var el = e.target, end = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), t0 = null;
       var pre = el.dataset.pre || '';
       function fmt(v) { return pre + v.toFixed(dec).replace('.', ','); }
-      if (rm) { el.textContent = fmt(end); return; }
       (function step(t) {
         t0 = t0 || t; var p = Math.min((t - t0) / 1600, 1);
         el.textContent = fmt(end * (1 - Math.pow(1 - p, 4)));
@@ -148,7 +157,7 @@
           var go = function () { var pr = lv.play(); if (pr && pr.catch) pr.catch(function () {}); loc.classList.add('has-video'); };
           if (lv.readyState >= 2) go(); else lv.addEventListener('loadeddata', go, { once: true });
         }
-      }, rm ? 0 : 2300);
+      }, 2300);
     }, { threshold: 0.35 });
     lio.observe(loc);
   }

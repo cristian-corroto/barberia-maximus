@@ -291,9 +291,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
 .lb-p{left:1.2rem;top:50%;translate:0 -50%}
 .lb-n{right:1.2rem;top:50%;translate:0 -50%}
 
+/* «Reducir movimiento»: versión suave, no apagada. Muchos móviles lo activan solos (ahorro de batería),
+   así que se mantienen el vídeo de fondo, los fundidos, las cortinas y los contadores; se quita lo que
+   desplaza o gira sin parar (grano, auroras, rejilla, bordes giratorios, zoom continuo, parallax). */
 @media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-  .js [data-r],.js .char,.js .stars svg{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+  html{scroll-behavior:auto}
+  .grain,.aurora span,.floor,.btn-line::before,.card::after,.card:hover::after,.scroll-cue,.status::before,.local.done .local-media>img{animation:none!important}
+  .js [data-r]:not([data-r="clip"]),.js .char{transform:none!important;filter:none!important}
+  .js .stars svg{transform:none!important}
+  .js .local-text{letter-spacing:-.04em;transform:none}
 }
 
 /* Reseñas: dos filas que se deslizan solas, en sentidos opuestos; se paran al pasar el ratón o el dedo */
