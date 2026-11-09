@@ -449,6 +449,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   .hero-top{display:none}
   .hero-bottom{margin-top:1.2rem}
 }
+/* Móvil y tablet en vertical: el vídeo de portada (horizontal) se reencuadra en la mitad de arriba, alineado a la
+   derecha y ampliado, para que se vea la acción (p. ej. la maquinilla cortando) y no quede detrás del texto.
+   Con --hv-x / --hv-top / --hv-h se puede ajustar el encuadre por negocio (en el <style> del <head>). */
+@media(max-width:1100px) and (orientation:portrait){
+  .hero-video{inset:auto 0 auto 0;top:var(--hv-top,-12%);height:var(--hv-h,64%);
+    -webkit-mask-image:linear-gradient(to bottom,#000 68%,transparent 100%);mask-image:linear-gradient(to bottom,#000 68%,transparent 100%)}
+  .hv-poster,.hv{object-position:var(--hv-x,100%) 50%}
+  .hero-shade{background:linear-gradient(to top,var(--bg) 30%,rgba(5,5,7,.82) 48%,rgba(5,5,7,.18) 66%,rgba(5,5,7,0) 82%,rgba(5,5,7,.5) 100%),
+    linear-gradient(90deg,rgba(5,5,7,.55),rgba(5,5,7,0) 55%)}
+}
 /* Pantallas táctiles (sin ratón): los retratos del equipo se colorean solos al aparecer,
    en lugar de quedarse en blanco y negro esperando un «pasar el ratón» que no existe */
 @media(hover:none){
