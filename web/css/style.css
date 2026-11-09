@@ -449,5 +449,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   .hero-top{display:none}
   .hero-bottom{margin-top:1.2rem}
 }
+/* Pantallas táctiles (sin ratón): los retratos del equipo se colorean solos al aparecer,
+   en lugar de quedarse en blanco y negro esperando un «pasar el ratón» que no existe */
+@media(hover:none){
+  .member.in img{filter:grayscale(0) contrast(1.02) brightness(1);transition:filter 1.6s var(--ease) 1.1s,transform 1.2s var(--ease)}
+  .member.in::before{opacity:.75;transition:opacity 1.6s 1.1s}
+}
 /* Enlaces de texto con zona táctil cómoda (≥ 44 px de alto) */
 .legal-foot nav a,.cta .ig,.where a[href^="tel:"]{display:inline-block;padding:.65rem 0}
