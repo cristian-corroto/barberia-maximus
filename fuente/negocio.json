@@ -1,0 +1,108 @@
+{
+  "_nota": "Ejemplo real (Barbería Maximus, Collado Villalba). Copia este archivo junto a una carpeta fotos/ con las imágenes del cliente y cambia los datos. Rutas de imágenes relativas a este JSON. Campos obligatorios: nombre, ciudad, telefono, direccion. Todo lo demás es opcional: si falta, la sección se omite.",
+
+  "nombre": "Barbería Maximus",
+  "marca_corta": "Maximus",
+  "tipo": "Barbería",
+  "ciudad": "Collado Villalba",
+  "provincia": "Madrid",
+  "codigo_postal": "28400",
+  "calle": "Calle Isla de Lobeira 15, local 10",
+  "direccion": "Calle Isla de Lobeira, esquina con Calle Playa de la Lanzada, local 10\n28400 Collado Villalba, Madrid",
+  "direccion_corta": "C/ Isla de Lobeira",
+  "telefono": "675 23 93 86",
+  "lat": 40.6198291,
+  "lng": -4.0159098,
+  "maps_url": "https://maps.app.goo.gl/KpC7SRNDeqqNaJu27",
+  "reservas_url": "https://yeasy.io/es/commerce/maximus-barberia",
+  "reservas_nombre": "Yeasy",
+  "instagram": "maximus.barberia",
+  "sitio_url": "https://barberia-maximus.netlify.app/",
+  "_indexar": "false = vista previa: Google no la indexa. Ponlo a true cuando el dueño dé permiso y estén los datos legales.",
+  "indexar": false,
+  "demo": false,
+
+  "_legal": "Solo 3 datos para el aviso legal (LSSI/RGPD). Si faltan, salen como [PENDIENTE]. registro_mercantil solo si es una S.L.",
+  "titular": "",
+  "nif": "",
+  "email": "",
+  "registro_mercantil": "",
+  "hosting": "Netlify",
+  "fecha_legal": "octubre de 2026",
+
+  "lema": "Un espacio donde el estilo se encuentra con la <b>autenticidad</b>.",
+  "subtitulo": "Corte, barba y afeitado. Asesoría y cuidado capilar.",
+  "frase_local": ["Corte, barba", "y afeitado"],
+  "alt_local": "Interior de Barbería Maximus: pared azul con plantas colgantes, tres espejos redondos y dos sillones de barbero",
+  "alt_oficio": "Tijeras de entresacar y peines de barbero sobre una mesa de madera",
+  "nota_precios": "Precios en el local. Reserva online con cancelación gratuita hasta 2 horas antes.",
+  "frase_reserva": "En un minuto, online. O llámanos y te buscamos hueco.",
+  "pilares": ["Corte, barba y afeitado", "Asesoría y cuidado capilar", "Productos de cosmética profesional"],
+
+  "_resenas": "Sin cifras que caducan: valoración media y un mínimo redondeado. Solo reseñas reales de 5 estrellas, texto literal.",
+  "valoracion": "4,9",
+  "resenas_minimo": 130,
+  "resenas_resumen": "Más de 130 reseñas en Google · 5,0 en la web de reservas",
+
+  "colores": { "acento": "#d9b25f", "acento_claro": "#f3d892", "frio": "#3b57d6", "extra": "#6a3fd1" },
+
+  "imagenes": {
+    "logo": "fotos/logo-redondo.png",
+    "logo_grande": "fotos/logo-grande.jpg",
+    "video": "fotos/hero.mp4",
+    "video_poster": "fotos/hero-poster.png",
+    "local": "fotos/local.jpg",
+    "oficio": "fotos/oficio.jpg",
+    "reserva_fondo": "fotos/reserva-fondo.jpg"
+  },
+
+  "servicios": [
+    { "nombre": "Corte de cabello", "duracion": "30 min", "precio": "15", "destacado": true },
+    { "nombre": "Perfilado de barba", "duracion": "30 min", "precio": "15", "destacado": true },
+    { "nombre": "Corte y arreglo de barba", "duracion": "1 h", "precio": "25", "destacado": true },
+    { "nombre": "2 cortes de cabello", "duracion": "40 min", "precio": "30" },
+    { "nombre": "Precision Blend, zona 1", "duracion": "15 min", "precio": "10" },
+    { "nombre": "Precision Blend, zona 2", "duracion": "20 min", "precio": "17" },
+    { "nombre": "Lavar y peinar", "duracion": "15 min", "precio": "10" },
+    { "nombre": "Limpieza facial", "duracion": "30 min", "precio": "15" },
+    { "nombre": "Perfilado de cejas", "duracion": "15 min", "precio": "6" }
+  ],
+
+  "trabajos": [
+    { "foto": "fotos/trabajo-1.jpg", "alt": "Corte con degradado alto y barba corta, visto de perfil" },
+    { "foto": "fotos/trabajo-2.jpg", "alt": "Corte con degradado y barba larga canosa, delante del espejo redondo de la barbería" },
+    { "foto": "fotos/trabajo-3.jpg", "alt": "Corte clásico peinado hacia atrás con barba corta" },
+    { "foto": "fotos/trabajo-4.jpg", "alt": "Corte con degradado bajo y barba corta" }
+  ],
+
+  "equipo": [
+    { "nombre": "Jorge Fariña", "rol": "Barbero", "foto": "fotos/jorge.jpg" },
+    { "nombre": "Angie Esquivel", "rol": "Barbera", "foto": "fotos/angie.jpg" }
+  ],
+
+  "resenas": [
+    { "autor": "Auditor", "fuente": "Google", "texto": "Para mí, sin duda, la mejor peluquería y barbería de todo Collado Villalba.\n\nAngie y Jorge son unos profesionales increíbles. Desde que probé con ellos, no he vuelto a otra peluquería. Tienen muchísimo gusto, un estilo muy refinado y saben adaptarse perfectamente a una gran variedad de estilos y, sobre todo, a lo que les pido según mis preferencias.\n\nEl trato es inmejorable: cercanos, atentos y siempre cuidando cada detalle. Se nota la experiencia, la pasión por su trabajo y el interés por conseguir siempre el resultado que buscas.\n\nTotalmente recomendable. Para mí, se han convertido en mi peluquería de confianza. ¡Angie y Jorge son unos profesionales de 10!" },
+    { "autor": "Mika", "fuente": "Yeasy", "detalle": "Corte con Angie", "texto": "Corte de 10, atención inmejorable y resultados magníficos. Llevo un año cortandome el pelo con Angie y no pienso cambiar" },
+    { "autor": "Angel Daniel A.", "fuente": "Google", "texto": "Llevo ya un tiempo cortándome el pelo con él y la verdad es que cada vez salgo más contento. Siempre se toma su tiempo, cuida mucho los detalles y entiende perfectamente cómo me gusta llevar el corte, incluso cuando le digo simplemente “hazme lo de siempre”. Además, el trato es de 10, siempre con buen ambiente y conversación. Se nota que le gusta lo que hace y que se preocupa por que el cliente salga satisfecho. Para mí ya es mi barbero de confianza. ¡100% recomendable!" },
+    { "autor": "Jose Manuel", "fuente": "Yeasy", "detalle": "Corte con Jorge", "texto": "Como siempre trato y profesionalidad, espectacular!!" },
+    { "autor": "Maine Coon", "fuente": "Google", "texto": "He ido a muchas barberias y es la mejor, es como estar en casa, y se toman su tiempo en dejarte lo mejor posible, siempre. Jorge y Angie, de seis estrellas. Volveré siempre" },
+    { "autor": "Leonardo F.", "fuente": "Google", "texto": "Sin duda, el mejor peluquero que he tenido. Desde que empecé a venir, siempre salgo encantado con el resultado. Es súper profesional, cuida cada detalle y entiende perfectamente lo que le pido." },
+    { "autor": "Alejandro", "fuente": "Yeasy", "detalle": "Limpieza facial con Angie", "texto": "De 10 como siempre El trato excelente y el servicio tambien" },
+    { "autor": "Sergio P.", "fuente": "Google", "texto": "Llevo desde que abrió yendo allí porque me pillaba cerca y ahora vivo bien lejos y sigo acudiendo. Es mi peluquero de confianza." },
+    { "autor": "Sahara Esp", "fuente": "Google", "texto": "La amabilidad y cordialidad, junto a un buen hacer y profesionalidad son sus señas de identidad.\n\nVolveré" },
+    { "autor": "", "fuente": "Google", "texto": "Fui a arreglarme la barba y hasta un masaje me han dado." },
+    { "autor": "Carlos", "fuente": "Yeasy", "detalle": "Corte con Angie", "texto": "Atención muy buena" },
+    { "autor": "", "fuente": "Google", "texto": "Muy amable, cercano, atento, económico. Mi hijo está encantado." }
+  ],
+
+  "_horario": "Horas en formato HH:MM. Días sin clave o con [] = cerrado.",
+  "horario": {
+    "lunes": [["10:00", "14:00"], ["16:00", "21:00"]],
+    "martes": [["10:00", "14:00"], ["16:00", "20:00"]],
+    "miércoles": [["10:00", "14:00"], ["16:00", "20:00"]],
+    "jueves": [["10:00", "14:00"], ["16:00", "20:00"]],
+    "viernes": [["10:00", "14:00"], ["16:00", "20:00"]],
+    "sábado": [["10:00", "16:00"]],
+    "domingo": []
+  }
+}
