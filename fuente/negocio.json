@@ -17,7 +17,7 @@
   "reservas_url": "https://yeasy.io/es/commerce/maximus-barberia",
   "reservas_nombre": "Yeasy",
   "instagram": "maximus.barberia",
-  "sitio_url": "https://barberia-maximus.netlify.app/",
+  "sitio_url": "https://barberia-maximus.pages.dev/",
   "_indexar": "false = vista previa: Google no la indexa. Ponlo a true cuando el dueño dé permiso y estén los datos legales.",
   "indexar": false,
   "demo": false,
