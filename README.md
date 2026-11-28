@@ -2,7 +2,7 @@
 
 Web de una página para Barbería Maximus (Collado Villalba), hecha con la plantilla `barberia-premium` de la skill `webs-negocios`. HTML, CSS y JS sin librerías ni compilación.
 
-- **Publicada (vista previa):** https://barberia-maximus.pages.dev
+- **Publicada (vista previa):** https://cristian-corroto.github.io/barberia-maximus
 - **Estado:** vista previa para enseñar al dueño. No se indexa en Google (`noindex`).
 
 ## Carpetas
@@ -11,7 +11,7 @@ Web de una página para Barbería Maximus (Collado Villalba), hecha con la plant
 |---|---|
 | `web/` | La web generada. Es lo que se publica. No se edita a mano: se regenera. |
 | `fuente/` | `negocio.json` (todos los datos), `fotos/` originales y la ficha del portfolio (no se publica). |
-| `web/_headers` | Cabeceras de seguridad, caché y `noindex` de la vista previa (Cloudflare Pages). |
+| `web/_headers` | Cabeceras de seguridad, caché y `noindex` para la réplica en Cloudflare Pages; en GitHub Pages, el `noindex` va en cada página. |
 
 ## Cambiar algo
 
