@@ -1,4 +1,4 @@
-// Ficha de la Barbería Maximus para el portfolio (C:\Users\cristian\Desktop\PORTFOLIO).
+// Ficha de la Barbería Maximus para el portfolio (C:\Users\cristian\Desktop\WEBS\PORTFOLIO).
 // Está aquí y no en el portfolio para que no se publique nada hasta tener el permiso del dueño.
 // Al publicarla:
 //   1. Copia portada-para-portfolio.webp a PORTFOLIO\public\proyectos\maximus-portada.webp
